@@ -1,3 +1,4 @@
+import utils.session
 from tkinter import *
 
 #Import Tk themed widgets
